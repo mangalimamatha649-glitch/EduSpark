@@ -1,4 +1,4 @@
-# KES EDUTECH
+# EduSpark
 
 A modern and responsive EdTech landing page built using React and Vite.
 
@@ -22,8 +22,8 @@ A modern and responsive EdTech landing page built using React and Vite.
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/KES-EDUTECH.git
-cd KES-EDUTECH
+git clone https://github.com/<your-username>/EduSpark.git
+cd EduSpark
 npm install
 npm run dev
 ```
