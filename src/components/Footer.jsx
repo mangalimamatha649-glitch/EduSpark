@@ -6,7 +6,7 @@ function Footer() {
       <div className="container footer-container">
 
         <div className="footer-about">
-          <h2>KES EDUTECH</h2>
+          <h2>EduSpark</h2>
 
           <p>
             Empowering learners with practical technology education through
@@ -18,11 +18,11 @@ function Footer() {
           <h3>Contact</h3>
 
           <p>
-            📞 +91 9182052360
+            📞 +91 6281426603
           </p>
 
           <p>
-            📧 kambalapallekasireddy@gmail.com
+            📧 mangalimamatha649@gmail.com
           </p>
 
           <p>
@@ -44,7 +44,7 @@ function Footer() {
       </div>
 
       <div className="footer-bottom">
-        © {new Date().getFullYear()} KES EDUTECH. All Rights Reserved.
+        © {new Date().getFullYear()} EduSpark. All Rights Reserved.
       </div>
     </footer>
   );
